@@ -25,7 +25,6 @@ dist
 
 # Grunt intermediate storage (http://gruntjs.com/creating-plugins#storing-task-files)
 .grunt
-.vscode
 .DS_Store
 
 # Bower dependency directory (https://bower.io/)
@@ -41,7 +40,6 @@ dist/
 # Dependency directories
 node_modules/
 jspm_packages/
-.vscode
 
 # TypeScript v1 declaration files
 typings/
@@ -62,8 +60,8 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 # next.js build output
 .next
 server/Model/alterTable.js
+config.bat
